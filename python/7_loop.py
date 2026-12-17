@@ -35,9 +35,29 @@ for i in range(1,11):
 
 # WAP to find the sum of first n numbers. (using while)
 
-n = 5
+'''n = 5
 sum = 0
 for i in range(1,n+1):
     sum += i
     
 print(sum)
+'''
+
+# print 1 to 100
+'''for i in range(1,100):
+    print(i)'''
+
+# print 100 to 1
+'''i = 100
+while i > 0:
+    print(i)
+    i -= 1'''
+
+# Print the multiplication table of a number n.
+n = 10
+
+for i in range(1,11):
+    print(i * n)
+
+
+

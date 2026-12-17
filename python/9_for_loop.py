@@ -56,10 +56,35 @@ for i in range(1,10):
 print(fact)'''
 
 
-sum = 0
+'''sum = 0
 for i in range(11):
     sum += i
-print(sum)
+print(sum)'''
 
+# for loop... 
+# Print the elements of the following list using a loop:
+
+# [1, 4, 9, 16, 25, 36, 49, 64, 81,100]
+
+'''ls = [1, 4, 9, 16, 25, 36, 49, 64, 81,100]
+
+for i in ls:
+    print(i)'''
+
+# Search for a number x in this tuple using loop:
+
+# [1, 4, 9, 16, 25, 36, 49, 64, 81,100]
+
+x = 100
+ls = [1, 4, 9, 16, 25, 36, 49, 64, 81,100]
+
+'''for i in ls:
+    if i == x:
+        print(i)'''
+
+# even number usnig help of range 
+
+for i in range(0,11,2):
+    print(i)
 
 

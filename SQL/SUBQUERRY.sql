@@ -19,3 +19,7 @@ INSERT INTO students (rollno, name, marks) VALUES
 SELECT name, marks
 FROM students
 WHERE marks > (SELECT AVG(marks) FROM students);
+
+SELECT name, rollno
+FROM students
+WHERE rollno IN (SELECT rollno FROM students WHERE rollno % 2 = 0);
